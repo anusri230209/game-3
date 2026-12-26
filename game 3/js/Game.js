@@ -1,3 +1,4 @@
+// Core game loop, state management, and system coordination
 import { AudioSystem } from './AudioSystem.js';
 import { PhysicsEngine } from './PhysicsEngine.js';
 import { Renderer } from './Renderer.js';
