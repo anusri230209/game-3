@@ -1,3 +1,4 @@
+// Capstan winch unit for hauling and paying out chain
 export class Capstan {
   constructor({ id, label, x, y, haulDirection = 1 }) {
     this.id = id;
