@@ -1,3 +1,4 @@
+// Renders capstan units, chains, and barge machinery
 export class MachineryRenderer {
   renderChain(ctx, capstan, barge, chain) {
     const startX = capstan.x + capstan.radius * 0.7;
