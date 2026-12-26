@@ -1,3 +1,4 @@
+// Renders water trenches, ripples, and current flow indicators
 export class WaterRenderer {
   renderTrench(ctx, lane, time) {
     const { barge, current, trenchY, trenchHeight } = lane;
