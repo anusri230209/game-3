@@ -1,3 +1,4 @@
+// Sweeping spotlight hazard that tracks and illuminates the canal
 export class Spotlight {
   constructor({ enabled = false, x = 640, y = 90, speed = 0.55, coneHalfAngle = 0.34 }) {
     this.enabled = enabled;
