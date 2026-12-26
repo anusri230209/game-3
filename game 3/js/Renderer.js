@@ -1,3 +1,4 @@
+// Coordinates canvas rendering across environment, water, and entity layers
 import { AssetLoader } from './AssetLoader.js';
 import { EnvironmentRenderer } from './renderers/EnvironmentRenderer.js';
 import { WaterRenderer } from './renderers/WaterRenderer.js';
