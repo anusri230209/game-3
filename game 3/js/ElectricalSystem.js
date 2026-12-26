@@ -1,3 +1,4 @@
+// Manages periodic electrical surges and warning cycles
 export class ElectricalSystem {
   constructor({ enabled = false, cycleDuration = 10, warnDuration = 2.4, surgeDuration = 2.2 }) {
     this.enabled = enabled;
