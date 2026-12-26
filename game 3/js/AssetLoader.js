@@ -1,3 +1,4 @@
+// Preloads and caches image assets for the game
 export class AssetLoader {
   constructor() {
     this.images = {};
