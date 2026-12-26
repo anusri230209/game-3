@@ -1,3 +1,4 @@
+// Handles keyboard and pointer input for capstan control
 export class InputManager {
   constructor(game) {
     this.game = game;
