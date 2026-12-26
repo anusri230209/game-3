@@ -1,3 +1,4 @@
+// Chain link connecting a capstan unit to a barge
 export class Chain {
   constructor(capstan, barge) {
     this.capstan = capstan;
