@@ -1,3 +1,4 @@
+// Simulates water current forces acting on the barge
 export class CurrentSystem {
   constructor({ baseForce = 42, amplitude = 16, frequency = 0.45, phase = 0 }) {
     this.baseForce = baseForce;
