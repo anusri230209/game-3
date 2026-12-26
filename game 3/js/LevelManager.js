@@ -1,3 +1,4 @@
+// Defines level configurations and builds lane entities
 import { Capstan } from './Capstan.js';
 import { Barge } from './Barge.js';
 import { Chain } from './Chain.js';
