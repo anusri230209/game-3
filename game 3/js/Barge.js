@@ -1,3 +1,4 @@
+// Barge entity representing the hauled vessel
 export class Barge {
   constructor({ id, x, y, width = 110, height = 42, dockX, minX }) {
     this.id = id;
