@@ -1,3 +1,4 @@
+// Renders canal walls, docks, and background structures
 export class EnvironmentRenderer {
   constructor(w, h) {
     this.w = w;
