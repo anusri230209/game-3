@@ -1,3 +1,4 @@
+// Simulates capstan torque, chain tension, and barge movement
 export class PhysicsEngine {
   updateLane(lane, dt, audio) {
     const { capstan, barge, chain, current } = lane;
