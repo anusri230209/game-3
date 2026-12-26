@@ -1,3 +1,4 @@
+// Updates and controls the DOM heads-up display
 export class HUD {
   constructor(game) {
     this.game = game;
