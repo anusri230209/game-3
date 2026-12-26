@@ -1,3 +1,4 @@
+// Renders plasma conduits, spotlights, and electrical surge effects
 export class LightingRenderer {
   renderPlasmaConduits(ctx, w, time) {
     const pulse = 0.65 + 0.35 * Math.sin(time * 3.2);
